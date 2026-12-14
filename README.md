@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/pihutyagi26/DSA-solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/pihutyagi26/DSA-solutions/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/pihutyagi26/DSA-solutions/tree/master/0257-binary-tree-paths) |
+| [0392-is-subsequence](https://github.com/pihutyagi26/DSA-solutions/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/pihutyagi26/DSA-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0844-backspace-string-compare](https://github.com/pihutyagi26/DSA-solutions/tree/master/0844-backspace-string-compare) |
 | [0940-distinct-subsequences-ii](https://github.com/pihutyagi26/DSA-solutions/tree/master/0940-distinct-subsequences-ii) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/pihutyagi26/DSA-solutions/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/pihutyagi26/DSA-solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/pihutyagi26/DSA-solutions/tree/master/0283-move-zeroes) |
+| [0392-is-subsequence](https://github.com/pihutyagi26/DSA-solutions/tree/master/0392-is-subsequence) |
 | [0844-backspace-string-compare](https://github.com/pihutyagi26/DSA-solutions/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/pihutyagi26/DSA-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/pihutyagi26/DSA-solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/pihutyagi26/DSA-solutions/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/pihutyagi26/DSA-solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/pihutyagi26/DSA-solutions/tree/master/0213-house-robber-ii) |
+| [0392-is-subsequence](https://github.com/pihutyagi26/DSA-solutions/tree/master/0392-is-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/pihutyagi26/DSA-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/pihutyagi26/DSA-solutions/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/pihutyagi26/DSA-solutions/tree/master/0940-distinct-subsequences-ii) |
